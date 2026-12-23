@@ -14,6 +14,8 @@ Test accuracy: 84.1% on 9,917 reviews.
     pip install -r requirements.txt
     streamlit run app.py
 
+    Live demo : https://movie-review-sentiment-mbspjpns7gxxcib4u7sfv9.streamlit.app/
+
 ## Retrain (Google Colab)
 Upload Movie_Sentiment_Analysis.ipynb and Reviews.csv.xz, then Runtime > Run all.
 
